@@ -8,6 +8,13 @@ title: Smart Defaults
 description: Default field values in the Jira Cloud Create dialog — user guide, privacy policy and support.
 show_downloads: false
 
+# Public address: used by jekyll-seo-tag for canonical links and by
+# jekyll-sitemap for sitemap.xml (both are supported on GitHub Pages).
+url: https://smart-defaults.vudia.site
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
 # Sidebar navigation, rendered by _layouts/default.html. Keep the order in sync
 # with the table of contents in index.md.
 nav:
@@ -15,6 +22,12 @@ nav:
     url: /
   - title: Rules and fields
     url: /rules.html
+  - title: Default priority
+    url: /default-priority.html
+  - title: Description templates
+    url: /description-template.html
+  - title: Assignee and due date
+    url: /default-assignee-due-date.html
   - title: FAQ
     url: /faq.html
   - title: Privacy policy

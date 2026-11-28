@@ -1,5 +1,6 @@
 ---
 title: Security Policy — Smart Defaults
+description: "How Smart Defaults is built on Atlassian Forge, access control, the permissions it declares, and how to report a vulnerability."
 ---
 
 # Security Policy

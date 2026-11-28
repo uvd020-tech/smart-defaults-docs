@@ -1,5 +1,6 @@
 ---
 title: FAQ — Smart Defaults
+description: "Answers about Smart Defaults: why a default was not applied, team-managed and company-managed projects, existing issues, sub-tasks, other apps, uninstalling and licenses."
 ---
 
 # FAQ

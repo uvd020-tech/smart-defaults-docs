@@ -1,5 +1,6 @@
 ---
 title: Rules and fields — Smart Defaults
+description: "Supported Jira fields, filling only empty fields or replacing values Jira sets itself, the priority-default label, {currentUser}, {today+N} and description formatting in Smart Defaults rules."
 ---
 
 # Rules and fields

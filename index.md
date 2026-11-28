@@ -1,5 +1,6 @@
 ---
 title: Smart Defaults — Documentation
+description: "Smart Defaults fills the Jira Cloud Create dialog with default values for each project and issue type: priority, assignee, labels, components, versions, dates, description templates and custom fields."
 ---
 
 # Smart Defaults
@@ -45,6 +46,9 @@ The app checks these permissions on the server for every action on a rule.
 | Page | What it covers |
 | --- | --- |
 | [Rules and fields](rules.md) | Supported fields, values, `{currentUser}` and `{today}`, description formatting, limits |
+| [Default priority per issue type](default-priority.md) | Give each issue type its own priority, for example High for every Bug |
+| [Description templates](description-template.md) | Pre-fill Description with sections, lists and today's date |
+| [Default assignee and due date](default-assignee-due-date.md) | Assign new issues to their creator and set a due date in N days |
 | [FAQ](faq.md) | Why a default was not applied, sub-tasks, uninstalling |
 | [Privacy Policy](privacy.md) | What is stored, read and written |
 | [Security Policy](security.md) | Architecture, permissions, vulnerability reporting |

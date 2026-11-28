@@ -1,0 +1,19 @@
+# Smart Defaults
+
+> Smart Defaults fills the Jira Cloud Create dialog with default values for each project and issue type: priority, assignee, labels, components, versions, dates, description templates and custom fields.
+
+Smart Defaults is a Jira Cloud app by Vudia, built on Atlassian Forge.
+Atlassian Marketplace listing: https://marketplace.atlassian.com/apps/2494740556/smart-defaults-prefill-default-values-for-jira
+Support: info@vudia.site
+
+## Docs
+
+- [Overview](https://smart-defaults.vudia.site/): Smart Defaults fills the Jira Cloud Create dialog with default values for each project and issue type: priority, assignee, labels, components, versions, dates, description templates and custom fields.
+- [Rules and fields](https://smart-defaults.vudia.site/rules.html): Supported Jira fields, filling only empty fields or replacing values Jira sets itself, the priority-default label, {currentUser}, {today+N} and description formatting in Smart Defaults rules.
+- [Default priority for each issue type](https://smart-defaults.vudia.site/default-priority.html): How to give each issue type (work type) its own default priority in the Jira Cloud Create dialog, for example High for every Bug, and what Jira's priority schemes do on their own.
+- [Description templates](https://smart-defaults.vudia.site/description-template.html): How to pre-fill the Description field of the Jira Cloud Create dialog with a template for each issue type, with headings, lists, bold text and today's date.
+- [Default assignee and due date](https://smart-defaults.vudia.site/default-assignee-due-date.html): How to make new Jira Cloud issues assigned to the person who creates them and due in seven days, set per project and issue type in the Create dialog.
+- [FAQ](https://smart-defaults.vudia.site/faq.html): Answers about Smart Defaults: why a default was not applied, team-managed and company-managed projects, existing issues, sub-tasks, other apps, uninstalling and licenses.
+- [Support](https://smart-defaults.vudia.site/support.html): How to get help with Smart Defaults, what to include in a request, feature requests and privacy or security questions.
+- [Privacy Policy](https://smart-defaults.vudia.site/privacy.html): What Smart Defaults stores, reads and writes in Jira, where the data lives on Atlassian Forge, analytics, retention and your rights.
+- [Security Policy](https://smart-defaults.vudia.site/security.html): How Smart Defaults is built on Atlassian Forge, access control, the permissions it declares, and how to report a vulnerability.

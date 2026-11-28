@@ -1,5 +1,6 @@
 ---
 title: Privacy Policy — Smart Defaults
+description: "What Smart Defaults stores, reads and writes in Jira, where the data lives on Atlassian Forge, analytics, retention and your rights."
 ---
 
 # Privacy Policy

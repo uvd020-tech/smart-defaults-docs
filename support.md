@@ -1,5 +1,6 @@
 ---
 title: Support — Smart Defaults
+description: "How to get help with Smart Defaults, what to include in a request, feature requests and privacy or security questions."
 ---
 
 # Support
