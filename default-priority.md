@@ -1,5 +1,5 @@
 ---
-title: Default priority for each issue type in Jira Cloud | Smart Defaults
+title: Default priority for each issue type in Jira Cloud
 description: "How to give each issue type (work type) its own default priority in the Jira Cloud Create dialog, for example High for every Bug, and what Jira's priority schemes do on their own."
 ---
 

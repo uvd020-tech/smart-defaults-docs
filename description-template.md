@@ -1,5 +1,5 @@
 ---
-title: Description template in the Jira Create dialog | Smart Defaults
+title: Description template in the Jira Create dialog
 description: "How to pre-fill the Description field of the Jira Cloud Create dialog with a template for each issue type, with headings, lists, bold text and today's date."
 ---
 

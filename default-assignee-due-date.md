@@ -1,5 +1,5 @@
 ---
-title: Default assignee and due date for new Jira issues | Smart Defaults
+title: Default assignee and due date for new Jira issues
 description: "How to make new Jira Cloud issues assigned to the person who creates them and due in seven days, set per project and issue type in the Create dialog."
 ---
 
