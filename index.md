@@ -1,17 +1,17 @@
 ---
-title: Smart Defaults — Documentation
+title: Smart Defaults – Documentation
 description: "Smart Defaults fills the Jira Cloud Create dialog with default values for each project and issue type: priority, assignee, labels, components, versions, dates, description templates and custom fields."
 ---
 
 # Smart Defaults
 
 Smart Defaults fills fields of the **Create** dialog with values
-you choose in advance. You define a rule for a project and an issue type — for
-example *Priority = High* and a label for every Bug in one project — and the
+you choose in advance. You define a rule for a project and an issue type – for
+example *Priority = High* and a label for every Bug in one project – and the
 dialog opens with those values already in place.
 
 The app is built on [Atlassian Forge](https://developer.atlassian.com/platform/forge/)
-and runs on Atlassian infrastructure. It declares no external permissions — see
+and runs on Atlassian infrastructure. It declares no external permissions – see
 the [Privacy Policy](privacy.md).
 
 ---
@@ -50,6 +50,7 @@ The app checks these permissions on the server for every action on a rule.
 | [Description templates](description-template.md) | Pre-fill Description with sections, lists and today's date |
 | [Default assignee and due date](default-assignee-due-date.md) | Assign new issues to their creator and set a due date in N days |
 | [FAQ](faq.md) | Why a default was not applied, sub-tasks, uninstalling |
+| [Release notes](release-notes.md) | What changed in each version |
 | [Privacy Policy](privacy.md) | What is stored, read and written |
 | [Security Policy](security.md) | Architecture, permissions, vulnerability reporting |
 | [Support](support.md) | How to reach us and what to include |

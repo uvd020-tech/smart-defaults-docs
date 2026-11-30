@@ -14,6 +14,7 @@ Support: info@vudia.site
 - [Description templates](https://smart-defaults.vudia.site/description-template.html): How to pre-fill the Description field of the Jira Cloud Create dialog with a template for each issue type, with headings, lists, bold text and today's date.
 - [Default assignee and due date](https://smart-defaults.vudia.site/default-assignee-due-date.html): How to make new Jira Cloud issues assigned to the person who creates them and due in seven days, set per project and issue type in the Create dialog.
 - [FAQ](https://smart-defaults.vudia.site/faq.html): Answers about Smart Defaults: why a default was not applied, team-managed and company-managed projects, existing issues, sub-tasks, other apps, uninstalling and licenses.
+- [Release notes](https://smart-defaults.vudia.site/release-notes.html): What changed in each version of Smart Defaults, newest first.
 - [Support](https://smart-defaults.vudia.site/support.html): How to get help with Smart Defaults, what to include in a request, feature requests and privacy or security questions.
 - [Privacy Policy](https://smart-defaults.vudia.site/privacy.html): What Smart Defaults stores, reads and writes in Jira, where the data lives on Atlassian Forge, analytics, retention and your rights.
 - [Security Policy](https://smart-defaults.vudia.site/security.html): How Smart Defaults is built on Atlassian Forge, access control, the permissions it declares, and how to report a vulnerability.

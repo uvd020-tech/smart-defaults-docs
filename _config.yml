@@ -5,7 +5,7 @@
 # Edit here, then copy the changed files over to that repository.
 theme: jekyll-theme-minimal
 title: Smart Defaults
-description: Default field values in the Jira Cloud Create dialog — user guide, privacy policy and support.
+description: Default field values in the Jira Cloud Create dialog – user guide, privacy policy and support.
 show_downloads: false
 
 # Public address: used by jekyll-seo-tag for canonical links and by
@@ -30,6 +30,8 @@ nav:
     url: /default-assignee-due-date.html
   - title: FAQ
     url: /faq.html
+  - title: Release notes
+    url: /release-notes.html
   - title: Privacy policy
     url: /privacy.html
   - title: Security policy

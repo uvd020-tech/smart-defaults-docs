@@ -1,5 +1,5 @@
 ---
-title: Security Policy — Smart Defaults
+title: Security Policy – Smart Defaults
 description: "How Smart Defaults is built on Atlassian Forge, access control, the permissions it declares, and how to report a vulnerability."
 ---
 
@@ -17,7 +17,7 @@ This policy describes how Smart Defaults ("the app"), developed and maintained b
 
 The app is built on **Atlassian Forge** and runs on Atlassian's infrastructure. It has no servers of its own and stores no data outside Atlassian. Its manifest declares no external permissions, so the Forge platform does not allow it to make outbound requests to other hosts, and its code contains none.
 
-Infrastructure-level controls — transport encryption, platform patching, physical security — are provided by Atlassian under its shared responsibility model; see the [Atlassian Trust Center](https://www.atlassian.com/trust). We do not operate any infrastructure of our own.
+Infrastructure-level controls – transport encryption, platform patching, physical security – are provided by Atlassian under its shared responsibility model; see the [Atlassian Trust Center](https://www.atlassian.com/trust). We do not operate any infrastructure of our own.
 
 ## 2. Data We Handle
 
@@ -29,7 +29,7 @@ Full detail is in the [Privacy Policy](privacy.md); in summary:
 
 ## 3. Authentication and Access Control
 
-The app has no login or credential system of its own. Every request is authenticated by the Forge platform using the Jira session of the signed-in person — we never collect, transmit, or store Atlassian usernames, passwords, or API tokens.
+The app has no login or credential system of its own. Every request is authenticated by the Forge platform using the Jira session of the signed-in person – we never collect, transmit, or store Atlassian usernames, passwords, or API tokens.
 
 Access to rules is checked on the server, for every request:
 
@@ -63,7 +63,7 @@ No external or outbound permissions are declared.
 
 ## 6. Vulnerability Management and Incident Response
 
-Vulnerabilities reported to us — whether by Atlassian, a researcher, or a customer — are triaged and fixed within the timeframes of Atlassian's Marketplace policy for cloud apps.
+Vulnerabilities reported to us – whether by Atlassian, a researcher, or a customer – are triaged and fixed within the timeframes of Atlassian's Marketplace policy for cloud apps.
 
 If we identify or are notified of a security incident affecting the app:
 
@@ -94,7 +94,7 @@ This policy is reviewed at least annually, and whenever we make a material chang
 ## Contact
 
 - **Security reports / vulnerability disclosure:** security@vudia.site
-- **General support:** info@vudia.site — see [Support](support.md)
+- **General support:** info@vudia.site – see [Support](support.md)
 - **Privacy questions:** see our [Privacy Policy](privacy.md)
 
 ---

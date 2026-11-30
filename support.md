@@ -1,5 +1,5 @@
 ---
-title: Support — Smart Defaults
+title: Support – Smart Defaults
 description: "How to get help with Smart Defaults, what to include in a request, feature requests and privacy or security questions."
 ---
 
@@ -13,7 +13,7 @@ Most questions are answered in the documentation:
 
 | Question | Page |
 | --- | --- |
-| A default was not applied | [FAQ — A default was not applied](faq.md#a-default-was-not-applied-why) |
+| A default was not applied | [FAQ – A default was not applied](faq.md#a-default-was-not-applied-why) |
 | Which fields are supported, what values are allowed | [Rules and fields](rules.md) |
 | `{currentUser}`, `{today}`, description formatting | [Rules and fields](rules.md#current-user) |
 | Sub-tasks, uninstalling, license | [FAQ](faq.md) |
@@ -41,7 +41,7 @@ To help us reproduce the problem, please include:
 ## Feature requests
 
 Send them to the same address. Tell us what you are trying to achieve rather
-than the solution you have in mind — it usually leads to a better fit.
+than the solution you have in mind – it usually leads to a better fit.
 
 ## Privacy and security
 

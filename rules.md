@@ -1,5 +1,5 @@
 ---
-title: Rules and fields — Smart Defaults
+title: Rules and fields – Smart Defaults
 description: "Supported Jira fields, filling only empty fields or replacing values Jira sets itself, the priority-default label, {currentUser}, {today+N} and description formatting in Smart Defaults rules."
 ---
 
@@ -28,7 +28,7 @@ type and that the app supports:
 | Field | Value you enter |
 | --- | --- |
 | Summary | Text, up to 255 characters |
-| Description | Text, up to 32 767 characters — see [formatting](#description-formatting) |
+| Description | Text, up to 32 767 characters – see [formatting](#description-formatting) |
 | Priority | One of the priorities |
 | Assignee, Reporter | A person, or the [current user](#current-user) |
 | Labels | One or more labels: no spaces, up to 255 characters each |
@@ -44,8 +44,8 @@ time zone; the editor adds your browser's offset.
 
 By default a field is filled **only if it is empty**. Turn on **Replace a value
 that is already filled** for a field to overwrite what is there. This is needed
-for values that Jira sets itself — Priority always starts with a system default
-— so the option is on by default for Priority and off for other fields.
+for values that Jira sets itself – Priority always starts with a system default
+– so the option is on by default for Priority and off for other fields.
 
 A field counts as empty when it has no value, when Assignee is *Automatic*, or
 when the description has no text.
@@ -99,7 +99,7 @@ The date is calculated in the browser when the dialog opens, in the person's
 local time, and is entered as `YYYY-MM-DD`. The shift is a whole number of days
 with up to four digits.
 
-The same tokens work inside text values — Summary, Description and text
+The same tokens work inside text values – Summary, Description and text
 fields: `Weekly report {today}` becomes `Weekly report 2026-10-15`.
 
 ## Description formatting
@@ -117,9 +117,9 @@ converted to Jira's rich text when the field expects it:
 
 ## What can prevent a field from being filled
 
-- The field is no longer on the create screen — it is skipped and the other
+- The field is no longer on the create screen – it is skipped and the other
   fields are still filled.
-- A select option, component or version in the rule has been deleted in Jira —
+- A select option, component or version in the rule has been deleted in Jira –
   that value is skipped and the others are still filled. Without this check
   Jira rejects the whole set of values.
 - A person hid the field with **Show fields** in the dialog. According to

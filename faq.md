@@ -1,5 +1,5 @@
 ---
-title: FAQ — Smart Defaults
+title: FAQ – Smart Defaults
 description: "Answers about Smart Defaults: why a default was not applied, team-managed and company-managed projects, existing issues, sub-tasks, other apps, uninstalling and licenses."
 ---
 
@@ -19,7 +19,7 @@ Check, in this order:
    **Replace a value that is already filled** is on for it.
 4. The value still exists in Jira. A deleted option, component or version is
    skipped.
-5. A few seconds have passed since you picked the issue type — the values can
+5. A few seconds have passed since you picked the issue type – the values can
    appear with a delay.
 
 The details are on [Rules and fields](rules.md#what-can-prevent-a-field-from-being-filled).
@@ -32,10 +32,10 @@ filled in a team-managed project and in a company-managed project.
 ## Does it change existing issues?
 
 No. Smart Defaults fills the Create dialog. The issue is created when the
-person clicks **Create**, with whatever values the dialog holds at that moment —
+person clicks **Create**, with whatever values the dialog holds at that moment –
 the person can change or clear any of them first. Issues created earlier are
 never changed. The only edit the app makes to an issue is the label
-`priority-default` right after the issue is created — see
+`priority-default` right after the issue is created – see
 [Mark issues created with the default Priority](rules.md#mark-issues-created-with-the-default-priority).
 
 ## What about sub-tasks?

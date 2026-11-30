@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy — Smart Defaults
+title: Privacy Policy – Smart Defaults
 description: "What Smart Defaults stores, reads and writes in Jira, where the data lives on Atlassian Forge, analytics, retention and your rights."
 ---
 
@@ -125,7 +125,7 @@ details.
 Since the app processes data on behalf of your organisation, requests for
 access, correction or deletion of personal data are best raised with your own
 Jira administrator, who controls the site. We will assist administrators with
-any such request — contact [info@vudia.site](mailto:info@vudia.site).
+any such request – contact [info@vudia.site](mailto:info@vudia.site).
 
 ## Changes to this policy
 
@@ -133,7 +133,7 @@ Material changes will be published on this page with an updated date above.
 
 ## Contact
 
-Vudia — [info@vudia.site](mailto:info@vudia.site)
+Vudia – [info@vudia.site](mailto:info@vudia.site)
 
 ---
 
