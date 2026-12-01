@@ -15,10 +15,11 @@ project and issue type pair; saving again replaces it.
 
 The rule is applied when the **Create** dialog is open for that project and
 issue type. Smart Defaults fills the dialog: nothing is created until the
-person clicks **Create**, and the person can change any value first. Issues
-created earlier are never changed. The only edit the app makes to an issue is
-the label described in
-[Mark issues created with the default Priority](#mark-issues-created-with-the-default-priority).
+person clicks **Create**, and the person can change any value first. An issue
+created without the dialog, for example on a board, gets the rule's values right
+after it is created: see
+[Issues created outside the Create dialog](#issues-created-outside-the-create-dialog).
+Issues created before that are never changed.
 
 ## Supported fields
 
@@ -49,6 +50,44 @@ for values that Jira sets itself – Priority always starts with a system defaul
 
 A field counts as empty when it has no value, when Assignee is *Automatic*, or
 when the description has no text.
+
+## Issues created outside the Create dialog
+
+Atlassian's documentation lists where Jira runs UI modifications: the
+**Create** button, the `c` keyboard shortcut and, in some cases, **Create
+subtask** and **Add a child issue**. An issue created any other way, for
+example inline on the backlog or a board, by automation or through the REST
+API, does not get the dialog's values.
+
+For such issues a rule has the option **Also fill issues created outside the
+Create dialog**. It is on by default, also for rules saved before version
+2.7.0. Right after the issue is created, the app fills it:
+
+- Only empty fields are filled; a field that already has a value is kept.
+- Priority is changed only if the issue has the default Priority and
+  **Replace a value that is already filled** is on for Priority.
+- Summary is never changed.
+- [Current user](#current-user) is the person who created the issue. If an app
+  created it, for example automation, fields set to the current user are left
+  as they are.
+- [Relative dates](#dates) are counted in the time zone of the person who
+  created the issue, as set in their Jira profile (UTC for issues created by an
+  app).
+
+An issue created in the Create dialog is not changed afterwards: what the
+person changed or cleared in the dialog stays as it is. To tell such issues
+apart, the app notes when a person opens the Create dialog; the next issue of
+that project and issue type that the person creates within 10 minutes counts as
+created in the dialog. So if someone opens the dialog, closes it without
+creating anything and creates an issue on a board within 10 minutes, that issue
+is not filled.
+
+The values appear a few seconds after the issue is created. The edit is made by
+the app (the issue history shows Smart Defaults), and the app asks Jira not to
+send notifications for it. We checked this on one site on 1 December 2026: an
+issue created inline on a board got the values about 3 seconds after it was
+created; issues created in the Create dialog, including two in a row with
+**Create another**, were not changed.
 
 ## Mark issues created with the default Priority
 

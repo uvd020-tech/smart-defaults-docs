@@ -7,7 +7,7 @@ description: "What Smart Defaults stores, reads and writes in Jira, where the da
 
 **App:** Smart Defaults
 
-**Last updated:** 15 October 2026
+**Last updated:** 1 December 2026
 
 [← Documentation home](index.md)
 
@@ -36,6 +36,13 @@ When an administrator saves a rule, the app stores it in Forge storage:
 Default values are whatever the administrator typed, so they may contain any
 text the administrator chose to enter.
 
+When a person opens the Create dialog for a project and issue type that have a
+rule, the app also stores the person's account ID, the project and issue type
+IDs and the time. The record is deleted when the person's next issue of that
+project and issue type is created, and expires after 10 minutes. It is used
+only to leave issues created in the dialog unchanged
+([details](rules.md#issues-created-outside-the-create-dialog)).
+
 The same values are also stored **in your Jira site** as a UI modification
 created by the app (its name is `smart-defaults`; it carries the field values and
 the project and issue type it applies to). Jira stores it as part of your site.
@@ -63,8 +70,13 @@ In the Create dialog the app also reads the create screen's allowed values
 deleted.
 
 As the app itself, right after an issue is created, it reads the issue's
-Priority, Labels, project and issue type, and the default priority of the
-project's priority scheme, to set or remove the label `priority-default`
+Priority, Labels, project, issue type and creator. If that project and issue
+type have a rule, it also reads the issue's fields that are in the rule, the
+time zone of the person who created the issue and the default priority of the
+project's priority scheme. It uses them to fill the empty fields of an issue
+created outside the Create dialog
+([details](rules.md#issues-created-outside-the-create-dialog)) and to set or
+remove the label `priority-default`
 ([details](rules.md#mark-issues-created-with-the-default-priority)). The app
 reads no other issue fields and does not store what it reads.
 
@@ -76,12 +88,17 @@ reads no other issue fields and does not store what it reads.
   not saved anywhere until the person clicks Create, and the person can change
   them first.
 
+- The rule's values in the empty fields of a newly created issue that was
+  created outside the Create dialog, when the rule has **Also fill issues
+  created outside the Create dialog** on. The app asks Jira not to send
+  notifications for this edit.
 - The label `priority-default` on a newly created issue: added when the rule
   for its project and issue type has the Priority mark on and the issue has the
   default Priority, removed otherwise. The app asks Jira not to send
   notifications for this edit.
 
-The app does not create issues and does not change any other field of an issue.
+The app does not create issues. Apart from these edits right after an issue is
+created, it does not change issues.
 
 ## Logs
 
@@ -90,7 +107,9 @@ The app does not create issues and does not change any other field of an issue.
   method, the status and the first 300 characters of Jira's response. After
   installation the app logs how many UI modifications it removed and created.
   When it adds or removes the label `priority-default`, it logs the action and
-  the issue's numeric ID.
+  the issue's numeric ID. When it fills an issue created outside the Create
+  dialog, it logs the issue's numeric ID and the IDs of the fields it filled,
+  and for a field Jira refused, the field's ID and the HTTP status.
   The app itself does not write rule values or people's names to the logs; the
   error text of Jira is logged as Jira returned it.
 - **The person's browser console**: in the Create dialog the app writes one

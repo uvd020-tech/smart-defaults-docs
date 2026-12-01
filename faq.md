@@ -21,6 +21,8 @@ Check, in this order:
    skipped.
 5. A few seconds have passed since you picked the issue type – the values can
    appear with a delay.
+6. For an issue created without the Create dialog, see
+   [Issues created outside the Create dialog](rules.md#issues-created-outside-the-create-dialog).
 
 The details are on [Rules and fields](rules.md#what-can-prevent-a-field-from-being-filled).
 
@@ -33,10 +35,13 @@ filled in a team-managed project and in a company-managed project.
 
 No. Smart Defaults fills the Create dialog. The issue is created when the
 person clicks **Create**, with whatever values the dialog holds at that moment –
-the person can change or clear any of them first. Issues created earlier are
-never changed. The only edit the app makes to an issue is the label
-`priority-default` right after the issue is created – see
-[Mark issues created with the default Priority](rules.md#mark-issues-created-with-the-default-priority).
+the person can change or clear any of them first. Issues created before a rule
+was saved are never changed. Right after an issue is created, the app may edit
+that new issue: it fills the empty fields of an issue created outside the
+Create dialog (see
+[Issues created outside the Create dialog](rules.md#issues-created-outside-the-create-dialog))
+and adds or removes the label `priority-default` (see
+[Mark issues created with the default Priority](rules.md#mark-issues-created-with-the-default-priority)).
 
 ## What about sub-tasks?
 
@@ -44,7 +49,10 @@ You can create a rule for a sub-task type; the editor marks these types with
 “(sub-task)”. Sub-tasks get defaults only when Jira opens the Create dialog for
 them: from **Create subtask**, when at least one more field besides Summary is
 set as required for that sub-task type. Otherwise Jira creates the sub-task
-straight from the inline “Name this subtask” box, and no defaults are applied.
+straight from the inline “Name this subtask” box without the dialog; such a
+sub-task gets the rule's values right after it is created when **Also fill
+issues created outside the Create dialog** is on (see
+[Issues created outside the Create dialog](rules.md#issues-created-outside-the-create-dialog)).
 We checked both cases on one site on 22 October 2026. Sub-task types are not
 offered in the issue type list of the regular Create dialog (checked on one site
 on 15 October 2026).

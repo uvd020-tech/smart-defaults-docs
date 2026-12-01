@@ -37,7 +37,7 @@ loading and applying the rule.
 | --- | --- |
 | Jira administrator | Open **Settings → Apps → Smart Defaults**, see and edit the rules of every project, use **Resync** |
 | Project administrator | Open **Project settings → Apps → Smart Defaults** and manage the rules of that project |
-| Anyone who creates issues | Get the defaults in the Create dialog; nothing to configure |
+| Anyone who creates issues | Get the defaults in the Create dialog and in issues created without it, for example on a board; nothing to configure |
 
 The app checks these permissions on the server for every action on a rule.
 

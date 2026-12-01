@@ -13,6 +13,16 @@ same as on the
 
 ---
 
+## December 1, 2026 – Issues created outside the Create dialog
+
+**Version:** 2.7.0
+
+| Area | Features and fixes |
+| --- | --- |
+| Rules | New rule option **Also fill issues created outside the Create dialog**, on by default, also for existing rules. An issue created without the dialog, for example inline on the backlog or a board, gets the rule's values in its empty fields right after it is created. Issues created in the Create dialog are not changed afterwards. [Details](rules.md#issues-created-outside-the-create-dialog) |
+
+---
+
 ## November 26, 2026 – Maintenance
 
 **Version:** 2.6.0
